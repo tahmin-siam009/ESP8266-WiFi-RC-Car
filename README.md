@@ -163,3 +163,7 @@ The project is released under the [MIT License](LICENSE). Third-party libraries 
 - [ESP8266 boot-pin guidance](https://docs.espressif.com/projects/esptool/en/latest/esp8266/advanced-topics/boot-mode-selection.html)
 - [Adafruit SSD1306 Arduino libraries](https://learn.adafruit.com/monochrome-oled-breakouts/arduino-library-and-examples)
 - [STMicroelectronics L298 datasheet](https://www.st.com/resource/en/datasheet/cd00000240.pdf)
+
+## Working Demonstration
+
+![RC Car Demonstration](images/demonstration.gif)
