@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs>
+<style>
+text{font-family:'DejaVu Sans',sans-serif;fill:#10233e}
+.head{font-size:27px;font-weight:bold;fill:#fff}
+.pin{font-family:'DejaVu Sans Mono',monospace;font-size:22px;font-weight:bold}
+.sub{font-size:17px;fill:#425b75}
+.label{font-size:18px;fill:#425b75}
+.wire{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</defs>
+<rect width="1400" height="900" fill="#f3f6fb"/>
+<rect width="1400" height="106" fill="#10233e"/>
+<text x="40" y="46" font-size="31" font-weight="bold" style="fill:white">Signal wiring reference</text>
+<text x="42" y="77" font-size="19" style="fill:#b9cee7">NodeMCU ESP8266  ·  Verified against the supplied firmware and earlier connection notes</text>
+
+<!-- NodeMCU -->
+<rect x="40" y="135" width="360" height="609" rx="13" fill="#fff" stroke="#becbda" stroke-width="2"/>
+<rect x="40" y="135" width="360" height="69" rx="13" fill="#10233e"/>
+<text x="62" y="178" class="head">NodeMCU ESP8266</text>
+
+<text x="68" y="247" class="pin">D5</text><text x="155" y="247" class="label">GPIO14</text>
+<text x="68" y="297" class="pin">D6</text><text x="155" y="297" class="label">GPIO12</text>
+<text x="68" y="347" class="pin">D7</text><text x="155" y="347" class="label">GPIO13</text>
+<text x="68" y="397" class="pin">D0</text><text x="155" y="397" class="label">GPIO16</text>
+<text x="68" y="447" class="pin">D8</text><text x="155" y="447" class="label">GPIO15 / PWM</text>
+<path d="M61 484H379" stroke="#d7e0eb"/>
+<text x="68" y="547" class="pin">D2</text><text x="155" y="547" class="label">GPIO4 / SDA</text>
+<text x="68" y="597" class="pin">D1</text><text x="155" y="597" class="label">GPIO5 / SCL</text>
+<path d="M61 628H379" stroke="#d7e0eb"/>
+<text x="68" y="687" class="pin">D4</text><text x="155" y="687" class="label">GPIO2 / HORN</text>
+<text x="68" y="720" class="sub">Active LOW</text>
+
+<!-- L298 -->
+<rect x="690" y="135" width="355" height="385" rx="13" fill="#fff" stroke="#becbda" stroke-width="2"/>
+<rect x="690" y="135" width="355" height="69" rx="13" fill="#10233e"/>
+<text x="715" y="178" class="head">L298N driver</text>
+<text x="710" y="247" class="pin">IN1</text>
+<text x="710" y="297" class="pin">IN2</text>
+<text x="710" y="347" class="pin">IN3</text>
+<text x="710" y="397" class="pin">IN4</text>
+<text x="710" y="447" class="pin">ENA</text>
+<text x="710" y="487" class="pin">ENB</text>
+<text x="956" y="270" class="pin">OUT1</text>
+<text x="956" y="306" class="pin">OUT2</text>
+<text x="956" y="368" class="pin">OUT3</text>
+<text x="956" y="404" class="pin">OUT4</text>
+<text x="839" y="487" class="sub">Remove EN jumpers</text>
+
+<!-- four direction wires -->
+<path d="M400 240H690" class="wire" stroke="#2563eb"/>
+<path d="M400 290H690" class="wire" stroke="#0d9488"/>
+<path d="M400 340H690" class="wire" stroke="#7c3aed"/>
+<path d="M400 390H690" class="wire" stroke="#dc2626"/>
+<!-- common enable split -->
+<path d="M400 440H690M579 440V480H690" class="wire" stroke="#d97706"/>
+<circle cx="579" cy="440" r="7" fill="#d97706"/>
+<rect x="468" y="456" width="92" height="24" rx="5" fill="#fff"/>
+<text x="514" y="473" font-size="15" fill="#425b75" text-anchor="middle">Shared EN</text>
+
+<!-- motors -->
+<rect x="1180" y="223" width="185" height="103" rx="12" fill="white" stroke="#becbda" stroke-width="2"/>
+<text x="1272" y="259" text-anchor="middle" font-size="22" font-weight="bold">Right motor</text>
+<text x="1272" y="288" text-anchor="middle" class="sub">N20 · 300 RPM</text>
+<rect x="1180" y="337" width="185" height="103" rx="12" fill="white" stroke="#becbda" stroke-width="2"/>
+<text x="1272" y="373" text-anchor="middle" font-size="22" font-weight="bold">Left motor</text>
+<text x="1272" y="402" text-anchor="middle" class="sub">N20 · 300 RPM</text>
+<path d="M1045 263H1180M1045 299H1180" class="wire" stroke="#2563eb"/>
+<path d="M1045 361H1180M1045 397H1180" class="wire" stroke="#7c3aed"/>
+
+<!-- OLED and horn -->
+<rect x="690" y="523" width="355" height="103" rx="12" fill="white" stroke="#becbda" stroke-width="2"/>
+<path d="M400 540H690M400 590H690" class="wire" stroke="#0d9488"/>
+<text x="710" y="547" class="pin">SDA</text><text x="710" y="597" class="pin">SCL</text>
+<text x="822" y="560" font-size="22" font-weight="bold">0.91″ OLED</text>
+<text x="822" y="586" class="sub">VCC: 3V3 · GND</text>
+<text x="822" y="609" class="sub">I²C address 0x3C</text>
+<rect x="690" y="650" width="355" height="94" rx="12" fill="#fff" stroke="#becbda" stroke-width="2"/>
+<path d="M400 680H690" class="wire" stroke="#d97706"/>
+<text x="710" y="687" class="pin">CTRL</text>
+<text x="822" y="678" font-size="22" font-weight="bold">Active buzzer</text>
+<text x="822" y="706" class="sub">Check voltage / current</text>
+<text x="822" y="727" class="sub">Use a driver if needed</text>
+
+<!-- ground/power notice -->
+<rect x="40" y="775" width="1325" height="97" rx="13" fill="#e5edf7"/>
+<text x="65" y="810" font-size="20" font-weight="bold">Common ground required  ·  Power supply wiring is documented separately</text>
+<text x="65" y="840" class="sub">D8 must be LOW and D4 HIGH at reset. Confirm battery and motor ratings, converter voltage, buzzer rating and module jumpers.</text>
+</svg>

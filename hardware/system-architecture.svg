@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="730" viewBox="0 0 1400 730">
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#2563eb"/></marker>
+  <marker id="gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#64748b"/></marker>
+  <style>
+  text {font-family: 'DejaVu Sans',sans-serif;fill:#10233e}
+  .h {font-weight:bold;font-size:25px}
+  .s {font-size:18px;fill:#425b75}
+  .small {font-size:16px;fill:#425b75}
+  .w {font-weight:bold;font-size:25px;fill:#fff}
+  .ws {font-size:18px;fill:#dbeafe}
+  </style>
+</defs>
+<rect width="1400" height="730" fill="#f3f6fb"/>
+<rect width="1400" height="106" fill="#10233e"/>
+<text x="42" y="46" font-size="31" font-weight="bold" fill="white" style="fill:white">System architecture</text>
+<text x="44" y="77" font-size="19" style="fill:#b9cee7">ESP8266 Wi-Fi RC Car  ·  Local browser control and differential drive</text>
+
+<!-- Browser and central controller -->
+<rect x="35" y="188" width="275" height="236" rx="16" fill="white" stroke="#c8d5e3" stroke-width="2"/>
+<rect x="60" y="220" width="83" height="150" rx="12" fill="#10233e"/>
+<rect x="68" y="234" width="67" height="122" rx="5" fill="#f1f5f9"/>
+<rect x="91" y="250" width="22" height="22" rx="4" fill="#2563eb"/>
+<rect x="70" y="275" width="20" height="20" rx="4" fill="#2563eb"/>
+<rect x="92" y="275" width="20" height="20" rx="4" fill="#dc2626"/>
+<rect x="114" y="275" width="20" height="20" rx="4" fill="#2563eb"/>
+<rect x="91" y="298" width="22" height="22" rx="4" fill="#2563eb"/>
+<rect x="76" y="331" width="51" height="13" rx="4" fill="#d97706"/>
+<text x="159" y="248" class="h">Phone</text>
+<text x="159" y="275" class="s">Browser UI</text>
+<text x="159" y="306" class="small">Direction</text>
+<text x="159" y="330" class="small">Speed</text>
+<text x="159" y="354" class="small">Horn</text>
+<text x="60" y="398" class="small">No app or internet needed</text>
+
+<rect x="470" y="188" width="330" height="236" rx="16" fill="#10233e"/>
+<text x="495" y="232" class="w">ESP8266 NodeMCU</text>
+<text x="495" y="264" class="ws">Wi-Fi access point</text>
+<text x="495" y="298" class="ws">Embedded HTTP server</text>
+<text x="495" y="332" class="ws">Direction + PWM logic</text>
+<text x="495" y="366" class="ws">Command timeout</text>
+<text x="495" y="400" class="ws">Display + horn control</text>
+<path d="M310 279H470" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M470 333H310" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="390" y="258" text-anchor="middle" font-size="16" fill="#2563eb">Wi-Fi / HTTP</text>
+<text x="390" y="359" text-anchor="middle" class="small">Web interface</text>
+
+<!-- driver and motors -->
+<rect x="923" y="188" width="223" height="160" rx="16" fill="#fff" stroke="#c8d5e3" stroke-width="2"/>
+<text x="947" y="230" class="h">L298N</text>
+<text x="947" y="262" class="s">Dual H-bridge</text>
+<text x="947" y="295" class="small">Two channels</text>
+<rect x="947" y="310" width="175" height="10" rx="5" fill="#2563eb"/>
+<path d="M800 268H923" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="862" y="248" text-anchor="middle" class="small">PWM + DIR</text>
+<rect x="1205" y="172" width="165" height="86" rx="14" fill="white" stroke="#c8d5e3" stroke-width="2"/>
+<text x="1287" y="205" class="h" font-size="22" text-anchor="middle">Right N20</text>
+<text x="1287" y="231" class="small" text-anchor="middle">300 RPM</text>
+<rect x="1205" y="280" width="165" height="86" rx="14" fill="white" stroke="#c8d5e3" stroke-width="2"/>
+<text x="1287" y="313" class="h" font-size="22" text-anchor="middle">Left N20</text>
+<text x="1287" y="339" class="small" text-anchor="middle">300 RPM</text>
+<path d="M1146 230H1205" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/><path d="M1146 304H1205" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- outputs -->
+<rect x="923" y="389" width="223" height="105" rx="16" fill="white" stroke="#c8d5e3" stroke-width="2"/>
+<text x="947" y="429" class="h">0.91″ OLED</text>
+<text x="947" y="465" class="small">IP / motion / speed</text>
+<path d="M800 382H856V442H923" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="869" y="420" class="small">I²C</text>
+<rect x="1205" y="389" width="165" height="105" rx="16" fill="white" stroke="#c8d5e3" stroke-width="2"/>
+<text x="1287" y="429" class="h" text-anchor="middle">Buzzer</text>
+<text x="1287" y="465" class="small" text-anchor="middle">Horn output</text>
+<path d="M690 424V523H1287V494" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1000" y="546" class="small" text-anchor="middle">Active-low horn signal</text>
+
+<!-- Power note -->
+<rect x="35" y="585" width="1335" height="112" rx="16" fill="#e5edf7"/>
+<text x="60" y="624" class="h">Power subsystem</text>
+<text x="60" y="654" class="small">Protected battery → compatible motor supply + LM2596S regulated logic supply. Common ground.</text>
+<text x="60" y="680" class="small">Logical architecture only. Confirm actual battery, converter output, jumper settings and load ratings before use.</text>
+</svg>
