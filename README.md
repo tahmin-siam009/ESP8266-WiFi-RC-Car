@@ -1,3 +1,6 @@
+
+![ESP8266 Wi-Fi RC Car](images/project-banner.jpg)
+
 # ESP8266 Wi-Fi RC Car
 
 A browser-controlled, two-wheel-drive RC car built with a NodeMCU ESP8266, an L298N dual H-bridge, and a compact OLED status display. Drive, steer, adjust the speed, or honk from a smartphone connected directly to the car's Wi-Fi network — no dedicated app or internet connection required.
